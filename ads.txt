@@ -1,0 +1,3 @@
+# ads.txt for mosi.lol
+# Paste the lines your ad networks give you, one per line. Format:
+# network-domain.com, your-publisher-id, DIRECT, certification-id
